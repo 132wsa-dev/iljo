@@ -14,7 +14,7 @@
 
 ### 내려받기
 
-[Releases](../../releases/latest)에서 `일조검토-<판>.zip`을 받으세요.
+[Releases](../../releases/latest)에서 `iljo-<판>.zip`을 받으세요.
 
 ### 필요한 것
 
@@ -80,7 +80,7 @@ The program's screens, guides and reports are in Korean.
 
 ### Download
 
-Get `일조검토-<version>.zip` from [Releases](../../releases/latest).
+Get `iljo-<version>.zip` from [Releases](../../releases/latest).
 
 ### Requirements
 
