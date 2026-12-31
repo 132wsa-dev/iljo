@@ -36,21 +36,25 @@
 
 ![도면을 불러온 화면](images/01-overview.png)
 
-**2. 그림자 보기** — 3D 아래 시간 막대를 끌면 동지일 그 시각의 그림자가 보입니다(맨 위 움직이는 그림). 측정점은 만족이면 초록, 불만족이면 빨강입니다. [아이소]·[평면]·[남측 정면]으로 시점을 바꿉니다.
+**2. 도면 없이 평면 위에 직접 그리기** — 일조 레이어를 그린 도면이 없으면 위쪽 <strong>[평면 깔기]</strong>로 배치도(DXF, PNG·JPG)를 깔고, 3D 위쪽 <strong>[동 그리기]</strong>로 외곽선 모서리를 차례로 누릅니다. 닫으면 바로 매스가 서고 계산합니다. 그리는 동안은 원근 없는 평면으로 보이고 깐 평면 선이 매스 위에 겹쳐 보여서, 지붕 위 옥탑 선도 보면서 그릴 수 있습니다. 점은 평면 선의 끝점과 선 위에 달라붙고(이미 그린 매스에는 붙지 않습니다), Shift를 누르면 직각, 숫자를 치고 Enter를 누르면 그 길이로 찍힙니다. <strong>[주변 건물]</strong>·<strong>[옥탑]</strong>도 같은 방법이고, 잘못 그린 것은 <strong>[지우기]</strong>를 누르고 두 번 눌러 지웁니다.
 
-**3. 호 라인과 층수 정하기** — 왼쪽 목록에서 호 라인을 누르면 오른쪽에 층수, 창 방향, 펜트하우스(맨 위층 옆 라인 합치기)가 나옵니다. 층수는 왼쪽 목록의 −/+로도 바꾸고, 바꾸면 바로 다시 계산합니다.
+![평면을 깔고 동과 옥탑을 그리는 화면](images/06-draw.png)
+
+**3. 그림자 보기** — 3D 아래 시간 막대를 끌면 동지일 그 시각의 그림자가 보입니다(맨 위 움직이는 그림). 측정점은 만족이면 초록, 불만족이면 빨강입니다. [아이소]·[평면]·[남측 정면]으로 시점을 바꿉니다.
+
+**4. 호 라인과 층수 정하기** — 왼쪽 목록에서 호 라인을 누르면 오른쪽에 층수, 창 방향, 펜트하우스(맨 위층 옆 라인 합치기)가 나옵니다. 층수는 왼쪽 목록의 −/+로도 바꾸고, 바꾸면 바로 다시 계산합니다.
 
 ![호 라인 패널](images/02-line.png)
 
-**4. 세대 결과 보기** — 3D에서 측정점을 누르면 그 세대의 연속·총 일조 시간, 08~16시 중 해가 드는 시간 막대, 가장 오래 가린 동이 나옵니다.
+**5. 세대 결과 보기** — 3D에서 측정점을 누르면 그 세대의 연속·총 일조 시간, 08~16시 중 해가 드는 시간 막대, 가장 오래 가린 동이 나옵니다.
 
 ![세대 패널](images/03-household.png)
 
-**5. 결과표** — 아래 <strong>[결과표]</strong>를 누르면 동별 합계와 층 × 호 표가 새 창으로 열립니다. <strong>[안 복제]</strong>·<strong>[안 비교]</strong>로 배치안 여러 개를 비교할 수도 있습니다.
+**6. 결과표** — 아래 <strong>[결과표]</strong>를 누르면 동별 합계와 층 × 호 표가 새 창으로 열립니다. <strong>[안 복제]</strong>·<strong>[안 비교]</strong>로 배치안 여러 개를 비교할 수도 있습니다.
 
 ![결과표](images/04-results.png)
 
-**6. 보고서 내보내기** — <strong>[PPT]</strong>는 계산 근거(태양 위치 표·궤적), 현황, 일영도 9컷, 동별 세대 결과 표를 만들고, <strong>[엑셀]</strong>은 요약·동별·세대 목록 시트를 만듭니다. 합계에서 빠지는 동·라인이나 다시 볼 세대가 있으면 노란 '확인할 것' 띠에 나오고, 내보낼 때 한 번 더 묻습니다.
+**7. 보고서 내보내기** — <strong>[PPT]</strong>는 계산 근거(태양 위치 표·궤적), 현황, 일영도 9컷, 동별 세대 결과 표를 만들고, <strong>[엑셀]</strong>은 요약·동별·세대 목록 시트를 만듭니다. 합계에서 빠지는 동·라인이나 다시 볼 세대가 있으면 노란 '확인할 것' 띠에 나오고, 내보낼 때 한 번 더 묻습니다.
 
 ![PPT 보고서 예: 계산 근거, 현황, 일영도, 세대별 결과](images/05-report.png)
 
@@ -102,21 +106,25 @@ The pictures below use an **example drawing**, roughly sketched after the layout
 
 ![The program after loading the example drawing](images/01-overview.png)
 
-**2. Watch the shadows** — Drag the time bar under the 3D view to see the shadows at that time on the winter solstice (the animation at the top). Measuring points are green when the unit passes and red when it fails. Switch views with [아이소] (isometric), [평면] (plan) and [남측 정면] (south elevation).
+**2. Or draw on a site plan** — Without a drawing on the sunlight layers, lay a site plan (DXF, PNG or JPG) with **[평면 깔기]** (Lay plan) and click the corners of a building outline after **[동 그리기]** (Draw building). Closing the outline raises the mass and calculates at once. While drawing, the view is a true plan without perspective and the plan's lines show on top of the masses, so you can trace rooftop outlines too. Points snap to the ends and edges of the plan's lines (not to masses already drawn); hold Shift for right angles, or type a length and press Enter. **[주변 건물]** (Surrounding building) and **[옥탑]** (Rooftop) work the same way, and **[지우기]** (Erase) removes a drawn shape on a second click.
 
-**3. Set unit lines and floors** — Click a unit line in the left list to see its floor count, window direction and penthouse option (merge the top-floor units of neighbouring lines) on the right. Floors can also be changed with −/+ in the left list; the program recalculates right away.
+![Drawing buildings and a rooftop on a laid site plan](images/06-draw.png)
+
+**3. Watch the shadows** — Drag the time bar under the 3D view to see the shadows at that time on the winter solstice (the animation at the top). Measuring points are green when the unit passes and red when it fails. Switch views with [아이소] (isometric), [평면] (plan) and [남측 정면] (south elevation).
+
+**4. Set unit lines and floors** — Click a unit line in the left list to see its floor count, window direction and penthouse option (merge the top-floor units of neighbouring lines) on the right. Floors can also be changed with −/+ in the left list; the program recalculates right away.
 
 ![Unit line panel](images/02-line.png)
 
-**4. Check a unit** — Click a measuring point in 3D to see that unit's continuous and total sunlight, a bar of sunlit time from 08:00 to 16:00, and the buildings that block it longest.
+**5. Check a unit** — Click a measuring point in 3D to see that unit's continuous and total sunlight, a bar of sunlit time from 08:00 to 16:00, and the buildings that block it longest.
 
 ![Unit panel](images/03-household.png)
 
-**5. Results table** — **[결과표]** (Results) at the bottom opens totals per building and a floor × line table in a new window. **[안 복제]** (Duplicate scheme) and **[안 비교]** (Compare schemes) let you compare several layouts.
+**6. Results table** — **[결과표]** (Results) at the bottom opens totals per building and a floor × line table in a new window. **[안 복제]** (Duplicate scheme) and **[안 비교]** (Compare schemes) let you compare several layouts.
 
 ![Results table](images/04-results.png)
 
-**6. Export reports** — **[PPT]** builds the calculation basis (sun position table and path), an overview, shadow diagrams at 9 times, and per-building unit tables; **[엑셀]** (Excel) builds summary, per-building and unit-list sheets. Anything that would be left out of the totals, or units worth a second look, appear in the yellow "to check" bar, and the program asks once more before exporting.
+**7. Export reports** — **[PPT]** builds the calculation basis (sun position table and path), an overview, shadow diagrams at 9 times, and per-building unit tables; **[엑셀]** (Excel) builds summary, per-building and unit-list sheets. Anything that would be left out of the totals, or units worth a second look, appear in the yellow "to check" bar, and the program asks once more before exporting.
 
 ![Example PPT pages: calculation basis, overview, shadow diagrams, per-unit results](images/05-report.png)
 
